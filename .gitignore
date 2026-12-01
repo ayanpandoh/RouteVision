@@ -26,3 +26,6 @@ frontend/public/demo/*.webm
 frontend/public/demo/still.jpg
 data/manifests/review_frames/
 
+.vercel
+.claude/
+CLAUDE_HANDOFF.md

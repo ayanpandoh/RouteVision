@@ -1,0 +1,14 @@
+.venv
+data
+models
+runs
+results
+tests
+api
+routevision
+scripts
+docs
+deploy
+*.pt
+**/node_modules
+frontend/dist

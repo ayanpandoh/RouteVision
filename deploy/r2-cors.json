@@ -1,1 +1,17 @@
-[{ "AllowedOrigins": ["https://your-project.vercel.app", "http://localhost:5173"], "AllowedMethods": ["PUT", "GET"], "AllowedHeaders": ["content-type"], "MaxAgeSeconds": 600 }]
+[
+  {
+    "AllowedOrigins": [
+      "https://routevision.dev",
+      "https://www.routevision.dev",
+      "http://localhost:5173"
+    ],
+    "AllowedMethods": [
+      "PUT",
+      "GET"
+    ],
+    "AllowedHeaders": [
+      "content-type"
+    ],
+    "MaxAgeSeconds": 600
+  }
+]
