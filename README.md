@@ -2,7 +2,6 @@
 
 Football route and separation analytics from video: detect and track players, split teams by jersey colour, map pixels to estimated field yards with a manually calibrated homography, and compute receiver route, speed and separation metrics, in a desktop analytics workspace (React frontend, FastAPI backend).
 
-**Current handoff:** [CLAUDE_HANDOFF.md](CLAUDE_HANDOFF.md) records the verified state, real results, launch commands and next priorities as of 30 November 2026. Read it before resuming development.
 
 **Route research expansion:** Route Lab (`/#/workspace/research`) now includes a real NFL trajectory library, historical comparisons, independently gated video inference and saved model evaluations. Models were trained on 4,226 source-labeled BDB 2021 Week 1 routes; the selected GRU scored 61.59% accuracy / 0.5677 macro F1 on held-out games and 63.14% / 0.5882 on a frozen Week 2 evaluation. These are tracking-chip results, not video-domain accuracy. BDB 2025 was withdrawn by its host. Current OBJ footage lacks independent calibration validation, so physical measurements are withheld. See the [research report](docs/research/ROUTE_RESEARCH_REPORT.md), [reproduction guide](docs/research/REPRODUCING.md) and [verification record](results/research/verification.json).
 
