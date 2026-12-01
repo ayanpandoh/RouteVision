@@ -1,0 +1,643 @@
+{
+  "schema_version": 1,
+  "kind": "fresh_cached_detection_tracker_benchmark",
+  "started_utc": "2026-11-30T23:25:22.633657+00:00",
+  "completed_utc": "2026-11-30T23:25:42.540898+00:00",
+  "scope": "Three tracker configurations on the existing 330-frame OBJ broadcast clip; fragmentation proxies and timings only.",
+  "identity_accuracy_evaluated": false,
+  "ground_truth_available": false,
+  "identity_metrics": {
+    "idf1": null,
+    "mota": null,
+    "hota": null,
+    "identity_switches": null
+  },
+  "input": {
+    "video": "data/videos/NFL_OBJ_Cowboys_2014.mp4",
+    "video_sha256": "b3bfa22683814f37e7cb653a936f6e8b56589f6bbf2edd77e70b8b7febfd0449",
+    "video_info": {
+      "fps": 29.97,
+      "n_frames": 330,
+      "width": 640,
+      "height": 360
+    },
+    "decoded_frames_preflight": 330,
+    "weights": "models/player_best.pt",
+    "weights_sha256": "161bc09789820d633eaff8f8812074e0b7771c4b02f8143105e6cfc11fe6a5fc",
+    "analysis_metadata_path": "data/cache/tracks_df557d5ff3f0.meta.json",
+    "analysis_metadata": {
+      "tracks_csv": "data/cache/tracks_df557d5ff3f0.csv",
+      "video": "data/videos/NFL_OBJ_Cowboys_2014.mp4",
+      "weights": "models/player_best.pt",
+      "imgsz": 1280,
+      "tracker": "bot_gmc_sparse_buf90",
+      "roi": false,
+      "max_frames": null,
+      "rows": 4175,
+      "tracks": 129,
+      "frames": 316,
+      "created": "2026-11-30T22:12:51+00:00"
+    }
+  },
+  "detection_cache": {
+    "path": "/var/folders/f3/xrs86vzj2x555fkq6b9bs19c0000gp/T/routevision-obj-benchmark-wst7mkew/dets_96d6ce0e04ff.csv",
+    "sha256": "d3049c3371cc2dfe5561b05cc71663cafbbfe8d227d5aca2b436a00a7fada613",
+    "status": "fresh_640_temporary_cache_replayed_identically",
+    "requested_cache_key": "96d6ce0e04ff",
+    "imgsz": 640,
+    "conf_floor": 0.05,
+    "classes": [
+      0
+    ],
+    "max_frames": null,
+    "rows": 7081,
+    "frames_with_detections": 330,
+    "frame_min": 0,
+    "frame_max": 329,
+    "min_stored_confidence": 0.0500287190079689,
+    "rows_after_shared_score_filter": 5918,
+    "strict_secondary_band_rows": 1610,
+    "fresh_detection_timing_separate_from_tracking": {
+      "detect_seconds": 9.645498991012573,
+      "detect_frames": 330
+    },
+    "existing_1280_cache_not_used": "data/cache/dets_ac197a05ea1c.csv",
+    "cache_resolution_note": "Current prepare_obj_starter.py and analysis metadata specify imgsz1280. No existing imgsz640 cache resolved. A separate temporary 640 cache was generated once; existing caches were preserved."
+  },
+  "protocol": {
+    "roi": null,
+    "appearance_reid": false,
+    "buffer_frames_all_configs": 30,
+    "video_frames_per_run": 330,
+    "warmup_full_runs_per_config": 1,
+    "measured_runs_per_config": 3,
+    "measured_run_order": [
+      [
+        "byte_default",
+        "bot_none",
+        "bot_sparse_gmc"
+      ],
+      [
+        "bot_none",
+        "bot_sparse_gmc",
+        "byte_default"
+      ],
+      [
+        "bot_sparse_gmc",
+        "byte_default",
+        "bot_none"
+      ]
+    ],
+    "opencv_rng_seed_each_run": 0,
+    "garbage_collection": "before each run, outside timed interval",
+    "timing_clock": "time.perf_counter",
+    "tracker_seconds_definition": "Sum of tracker.update calls only, including GMC computation when enabled; excludes frame decoding, per-frame input construction and output aggregation.",
+    "wall_seconds_definition": "Complete track_detections call including video metadata, filtering, tracker creation, per-frame inputs, output aggregation and GMC-only video decoding; excludes detector execution, CSV read, warmup, metrics and JSON writing.",
+    "decode_policy": "Repository harness: only BoT-SORT sparseOptFlow decodes video frames; both no-GMC configurations use cached detections without decoding. Wall time includes that extra required GMC cost.",
+    "detector_execution": "Once only at imgsz640; all configurations/repetitions replay the same in-memory detection DataFrame.",
+    "thread_settings": "Existing process defaults, unchanged; counts recorded under environment."
+  },
+  "environment": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.11.17",
+    "versions": {
+      "ultralytics": "8.4.223",
+      "numpy": "2.4.6",
+      "pandas": "3.1.2",
+      "scipy": "1.17.1",
+      "torch": "2.15.0",
+      "opencv-python": "5.1.0.95"
+    },
+    "detector_device": "mps",
+    "mps_available": true,
+    "opencv_threads": 1,
+    "torch_cpu_threads": 8,
+    "source_files": {
+      "routevision.tracking": {
+        "path": "/Users/Ayan/Desktop/Projects/RouteVisionAI/routevision/tracking.py",
+        "sha256": "68fbb8ca61a7c2f9835fc5385fef4fe9c71b4c8ec50719a4a68927d11f98ad27"
+      },
+      "ultralytics.byte_tracker": {
+        "path": "/Users/Ayan/Desktop/Projects/RouteVisionAI/.venv/lib/python3.11/site-packages/ultralytics/trackers/byte_tracker.py",
+        "sha256": "7d4a16b926e43c2c9c5a65e250839c6c3eb0c2c81c82f7febb3cbc995dc7d32d"
+      },
+      "ultralytics.bot_sort": {
+        "path": "/Users/Ayan/Desktop/Projects/RouteVisionAI/.venv/lib/python3.11/site-packages/ultralytics/trackers/bot_sort.py",
+        "sha256": "b157cbc33f75f1132df530f04361824bc39a30d4051ce6df1cd5c388e49b3117"
+      },
+      "ultralytics.gmc": {
+        "path": "/Users/Ayan/Desktop/Projects/RouteVisionAI/.venv/lib/python3.11/site-packages/ultralytics/trackers/utils/gmc.py",
+        "sha256": "277f4dafdfd1bced1a26b0cefec186132ebc7180ad9b5eef22d5200765e74af4"
+      },
+      "ultralytics.matching": {
+        "path": "/Users/Ayan/Desktop/Projects/RouteVisionAI/.venv/lib/python3.11/site-packages/ultralytics/trackers/utils/matching.py",
+        "sha256": "b253e58d9967d993b5cd9f634a86749d4868a0056adeb2c86177442ea29678a1"
+      }
+    }
+  },
+  "metric_definitions": {
+    "fragmentation_ratio": "Number of created tracker IDs / median per-frame tracked-box count over frames with at least one output box; no GT.",
+    "median_track_len": "Median number of output observations per tracker ID, in frames.",
+    "mean_gaps_per_track": "Mean (last_frame - first_frame + 1 - observed_frame_count) over tracker IDs.",
+    "late_births": "Count of tracker IDs first output strictly after frame30 (zero-based).",
+    "tracks_ge_30f": "Number of tracker IDs with at least30 output observations.",
+    "tracks_ge_100f": "Number of tracker IDs with at least100 output observations."
+  },
+  "results": [
+    {
+      "config": {
+        "name": "byte_default",
+        "tracker_type": "bytetrack",
+        "det_conf": 0.1,
+        "track_high_thresh": 0.25,
+        "track_low_thresh": 0.1,
+        "new_track_thresh": 0.25,
+        "track_buffer": 30,
+        "match_thresh": 0.8,
+        "fuse_score": true,
+        "gmc_method": "none",
+        "with_reid": false,
+        "reid_model": "yolo11n-cls.pt",
+        "proximity_thresh": 0.5,
+        "appearance_thresh": 0.8
+      },
+      "runs": [
+        {
+          "run": 1,
+          "wall_seconds": 0.319090458098799,
+          "wall_ms_per_video_frame": 0.9669407821175727,
+          "wall_video_frames_per_second": 1034.1894958758783,
+          "tracker_seconds": 0.23233325220644474,
+          "tracker_ms_per_frame": 0.7040401582013477,
+          "dets_in": 5918,
+          "dets_after_roi": 5918,
+          "frames": 330,
+          "tracker_update_frames_per_second": 1420.3735232302063,
+          "fragmentation_proxies": {
+            "tracks": 139,
+            "median_track_len": 12.0,
+            "mean_track_len": 25.741007194244606,
+            "tracks_ge_30f": 40,
+            "tracks_ge_100f": 3,
+            "median_concurrent": 12.0,
+            "fragmentation_ratio": 11.583333333333334,
+            "late_births": 104,
+            "mean_gaps_per_track": 7.23021582733813,
+            "detections": 3578
+          },
+          "output_tracks_sha256": "8258fa621a84e815fd960bcb816affe9d8ed3bdbb386ffffbd65152868744e0e",
+          "first_output_frame": 0,
+          "last_output_frame": 329
+        },
+        {
+          "run": 2,
+          "wall_seconds": 0.42440220806747675,
+          "wall_ms_per_video_frame": 1.286067297174172,
+          "wall_video_frames_per_second": 777.5642862525647,
+          "tracker_seconds": 0.27510537253692746,
+          "tracker_ms_per_frame": 0.8336526440512954,
+          "dets_in": 5918,
+          "dets_after_roi": 5918,
+          "frames": 330,
+          "tracker_update_frames_per_second": 1199.5403686843813,
+          "fragmentation_proxies": {
+            "tracks": 139,
+            "median_track_len": 12.0,
+            "mean_track_len": 25.741007194244606,
+            "tracks_ge_30f": 40,
+            "tracks_ge_100f": 3,
+            "median_concurrent": 12.0,
+            "fragmentation_ratio": 11.583333333333334,
+            "late_births": 104,
+            "mean_gaps_per_track": 7.23021582733813,
+            "detections": 3578
+          },
+          "output_tracks_sha256": "8258fa621a84e815fd960bcb816affe9d8ed3bdbb386ffffbd65152868744e0e",
+          "first_output_frame": 0,
+          "last_output_frame": 329
+        },
+        {
+          "run": 3,
+          "wall_seconds": 0.31139412499032915,
+          "wall_ms_per_video_frame": 0.943618560576755,
+          "wall_video_frames_per_second": 1059.75024419696,
+          "tracker_seconds": 0.22925674938596785,
+          "tracker_ms_per_frame": 0.6947174223817207,
+          "dets_in": 5918,
+          "dets_after_roi": 5918,
+          "frames": 330,
+          "tracker_update_frames_per_second": 1439.4341753682666,
+          "fragmentation_proxies": {
+            "tracks": 139,
+            "median_track_len": 12.0,
+            "mean_track_len": 25.741007194244606,
+            "tracks_ge_30f": 40,
+            "tracks_ge_100f": 3,
+            "median_concurrent": 12.0,
+            "fragmentation_ratio": 11.583333333333334,
+            "late_births": 104,
+            "mean_gaps_per_track": 7.23021582733813,
+            "detections": 3578
+          },
+          "output_tracks_sha256": "8258fa621a84e815fd960bcb816affe9d8ed3bdbb386ffffbd65152868744e0e",
+          "first_output_frame": 0,
+          "last_output_frame": 329
+        }
+      ],
+      "fragmentation_proxies": {
+        "tracks": 139,
+        "median_track_len": 12.0,
+        "mean_track_len": 25.741007194244606,
+        "tracks_ge_30f": 40,
+        "tracks_ge_100f": 3,
+        "median_concurrent": 12.0,
+        "fragmentation_ratio": 11.583333333333334,
+        "late_births": 104,
+        "mean_gaps_per_track": 7.23021582733813,
+        "detections": 3578
+      },
+      "fragmentation_identical_across_runs": true,
+      "output_tracks_identical_across_runs": true,
+      "timing_summary": {
+        "wall_seconds": {
+          "median": 0.319090458098799,
+          "min": 0.31139412499032915,
+          "max": 0.42440220806747675,
+          "values": [
+            0.319090458098799,
+            0.42440220806747675,
+            0.31139412499032915
+          ]
+        },
+        "wall_ms_per_video_frame": {
+          "median": 0.9669407821175727,
+          "min": 0.943618560576755,
+          "max": 1.286067297174172,
+          "values": [
+            0.9669407821175727,
+            1.286067297174172,
+            0.943618560576755
+          ]
+        },
+        "tracker_seconds": {
+          "median": 0.23233325220644474,
+          "min": 0.22925674938596785,
+          "max": 0.27510537253692746,
+          "values": [
+            0.23233325220644474,
+            0.27510537253692746,
+            0.22925674938596785
+          ]
+        },
+        "tracker_ms_per_frame": {
+          "median": 0.7040401582013477,
+          "min": 0.6947174223817207,
+          "max": 0.8336526440512954,
+          "values": [
+            0.7040401582013477,
+            0.8336526440512954,
+            0.6947174223817207
+          ]
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "bot_none",
+        "tracker_type": "botsort",
+        "det_conf": 0.1,
+        "track_high_thresh": 0.25,
+        "track_low_thresh": 0.1,
+        "new_track_thresh": 0.25,
+        "track_buffer": 30,
+        "match_thresh": 0.8,
+        "fuse_score": true,
+        "gmc_method": "none",
+        "with_reid": false,
+        "reid_model": "yolo11n-cls.pt",
+        "proximity_thresh": 0.5,
+        "appearance_thresh": 0.8
+      },
+      "runs": [
+        {
+          "run": 1,
+          "wall_seconds": 0.4114124169573188,
+          "wall_ms_per_video_frame": 1.246704293810057,
+          "wall_video_frames_per_second": 802.1148278425326,
+          "tracker_seconds": 0.2714829894248396,
+          "tracker_ms_per_frame": 0.822675725529817,
+          "dets_in": 5918,
+          "dets_after_roi": 5918,
+          "frames": 330,
+          "tracker_update_frames_per_second": 1215.5457721278735,
+          "fragmentation_proxies": {
+            "tracks": 133,
+            "median_track_len": 18.0,
+            "mean_track_len": 27.24812030075188,
+            "tracks_ge_30f": 46,
+            "tracks_ge_100f": 3,
+            "median_concurrent": 11.0,
+            "fragmentation_ratio": 12.090909090909092,
+            "late_births": 98,
+            "mean_gaps_per_track": 5.977443609022556,
+            "detections": 3624
+          },
+          "output_tracks_sha256": "2ab7fcbb88ef1ce9b256436ad1796c55eff1bc8219ca0643daa96706d6394277",
+          "first_output_frame": 0,
+          "last_output_frame": 329
+        },
+        {
+          "run": 2,
+          "wall_seconds": 0.33172091701999307,
+          "wall_ms_per_video_frame": 1.005214900060585,
+          "wall_video_frames_per_second": 994.8121540376384,
+          "tracker_seconds": 0.23565542651340365,
+          "tracker_ms_per_frame": 0.7141073530709202,
+          "dets_in": 5918,
+          "dets_after_roi": 5918,
+          "frames": 330,
+          "tracker_update_frames_per_second": 1400.3496752969115,
+          "fragmentation_proxies": {
+            "tracks": 133,
+            "median_track_len": 18.0,
+            "mean_track_len": 27.24812030075188,
+            "tracks_ge_30f": 46,
+            "tracks_ge_100f": 3,
+            "median_concurrent": 11.0,
+            "fragmentation_ratio": 12.090909090909092,
+            "late_births": 98,
+            "mean_gaps_per_track": 5.977443609022556,
+            "detections": 3624
+          },
+          "output_tracks_sha256": "2ab7fcbb88ef1ce9b256436ad1796c55eff1bc8219ca0643daa96706d6394277",
+          "first_output_frame": 0,
+          "last_output_frame": 329
+        },
+        {
+          "run": 3,
+          "wall_seconds": 0.3039469998329878,
+          "wall_ms_per_video_frame": 0.9210515146454176,
+          "wall_video_frames_per_second": 1085.715602329774,
+          "tracker_seconds": 0.2228655384387821,
+          "tracker_ms_per_frame": 0.6753501164811578,
+          "dets_in": 5918,
+          "dets_after_roi": 5918,
+          "frames": 330,
+          "tracker_update_frames_per_second": 1480.7134486189132,
+          "fragmentation_proxies": {
+            "tracks": 133,
+            "median_track_len": 18.0,
+            "mean_track_len": 27.24812030075188,
+            "tracks_ge_30f": 46,
+            "tracks_ge_100f": 3,
+            "median_concurrent": 11.0,
+            "fragmentation_ratio": 12.090909090909092,
+            "late_births": 98,
+            "mean_gaps_per_track": 5.977443609022556,
+            "detections": 3624
+          },
+          "output_tracks_sha256": "2ab7fcbb88ef1ce9b256436ad1796c55eff1bc8219ca0643daa96706d6394277",
+          "first_output_frame": 0,
+          "last_output_frame": 329
+        }
+      ],
+      "fragmentation_proxies": {
+        "tracks": 133,
+        "median_track_len": 18.0,
+        "mean_track_len": 27.24812030075188,
+        "tracks_ge_30f": 46,
+        "tracks_ge_100f": 3,
+        "median_concurrent": 11.0,
+        "fragmentation_ratio": 12.090909090909092,
+        "late_births": 98,
+        "mean_gaps_per_track": 5.977443609022556,
+        "detections": 3624
+      },
+      "fragmentation_identical_across_runs": true,
+      "output_tracks_identical_across_runs": true,
+      "timing_summary": {
+        "wall_seconds": {
+          "median": 0.33172091701999307,
+          "min": 0.3039469998329878,
+          "max": 0.4114124169573188,
+          "values": [
+            0.4114124169573188,
+            0.33172091701999307,
+            0.3039469998329878
+          ]
+        },
+        "wall_ms_per_video_frame": {
+          "median": 1.005214900060585,
+          "min": 0.9210515146454176,
+          "max": 1.246704293810057,
+          "values": [
+            1.246704293810057,
+            1.005214900060585,
+            0.9210515146454176
+          ]
+        },
+        "tracker_seconds": {
+          "median": 0.23565542651340365,
+          "min": 0.2228655384387821,
+          "max": 0.2714829894248396,
+          "values": [
+            0.2714829894248396,
+            0.23565542651340365,
+            0.2228655384387821
+          ]
+        },
+        "tracker_ms_per_frame": {
+          "median": 0.7141073530709202,
+          "min": 0.6753501164811578,
+          "max": 0.822675725529817,
+          "values": [
+            0.822675725529817,
+            0.7141073530709202,
+            0.6753501164811578
+          ]
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "bot_sparse_gmc",
+        "tracker_type": "botsort",
+        "det_conf": 0.1,
+        "track_high_thresh": 0.25,
+        "track_low_thresh": 0.1,
+        "new_track_thresh": 0.25,
+        "track_buffer": 30,
+        "match_thresh": 0.8,
+        "fuse_score": true,
+        "gmc_method": "sparseOptFlow",
+        "with_reid": false,
+        "reid_model": "yolo11n-cls.pt",
+        "proximity_thresh": 0.5,
+        "appearance_thresh": 0.8
+      },
+      "runs": [
+        {
+          "run": 1,
+          "wall_seconds": 1.3498842080589384,
+          "wall_ms_per_video_frame": 4.090558206239208,
+          "wall_video_frames_per_second": 244.46541268493127,
+          "tracker_seconds": 1.169310197699815,
+          "tracker_ms_per_frame": 3.543364235453985,
+          "dets_in": 5918,
+          "dets_after_roi": 5918,
+          "frames": 330,
+          "tracker_update_frames_per_second": 282.2176704258227,
+          "fragmentation_proxies": {
+            "tracks": 127,
+            "median_track_len": 17.0,
+            "mean_track_len": 29.551181102362204,
+            "tracks_ge_30f": 46,
+            "tracks_ge_100f": 4,
+            "median_concurrent": 12.0,
+            "fragmentation_ratio": 10.583333333333334,
+            "late_births": 92,
+            "mean_gaps_per_track": 6.299212598425197,
+            "detections": 3753
+          },
+          "output_tracks_sha256": "3bb6b095f26755ad2f4d2e9aeb725272507632be21129d44b99519fc3c540ae5",
+          "first_output_frame": 0,
+          "last_output_frame": 329
+        },
+        {
+          "run": 2,
+          "wall_seconds": 1.4820477499160916,
+          "wall_ms_per_video_frame": 4.49105378762452,
+          "wall_video_frames_per_second": 222.66489053317173,
+          "tracker_seconds": 1.246971330139786,
+          "tracker_ms_per_frame": 3.778701000423594,
+          "dets_in": 5918,
+          "dets_after_roi": 5918,
+          "frames": 330,
+          "tracker_update_frames_per_second": 264.6412086820046,
+          "fragmentation_proxies": {
+            "tracks": 127,
+            "median_track_len": 17.0,
+            "mean_track_len": 29.551181102362204,
+            "tracks_ge_30f": 46,
+            "tracks_ge_100f": 4,
+            "median_concurrent": 12.0,
+            "fragmentation_ratio": 10.583333333333334,
+            "late_births": 92,
+            "mean_gaps_per_track": 6.299212598425197,
+            "detections": 3753
+          },
+          "output_tracks_sha256": "3bb6b095f26755ad2f4d2e9aeb725272507632be21129d44b99519fc3c540ae5",
+          "first_output_frame": 0,
+          "last_output_frame": 329
+        },
+        {
+          "run": 3,
+          "wall_seconds": 1.3964232080616057,
+          "wall_ms_per_video_frame": 4.231585478974563,
+          "wall_video_frames_per_second": 236.3180431941385,
+          "tracker_seconds": 1.191982404096052,
+          "tracker_ms_per_frame": 3.612067891200158,
+          "dets_in": 5918,
+          "dets_after_roi": 5918,
+          "frames": 330,
+          "tracker_update_frames_per_second": 276.84972434660875,
+          "fragmentation_proxies": {
+            "tracks": 127,
+            "median_track_len": 17.0,
+            "mean_track_len": 29.551181102362204,
+            "tracks_ge_30f": 46,
+            "tracks_ge_100f": 4,
+            "median_concurrent": 12.0,
+            "fragmentation_ratio": 10.583333333333334,
+            "late_births": 92,
+            "mean_gaps_per_track": 6.299212598425197,
+            "detections": 3753
+          },
+          "output_tracks_sha256": "3bb6b095f26755ad2f4d2e9aeb725272507632be21129d44b99519fc3c540ae5",
+          "first_output_frame": 0,
+          "last_output_frame": 329
+        }
+      ],
+      "fragmentation_proxies": {
+        "tracks": 127,
+        "median_track_len": 17.0,
+        "mean_track_len": 29.551181102362204,
+        "tracks_ge_30f": 46,
+        "tracks_ge_100f": 4,
+        "median_concurrent": 12.0,
+        "fragmentation_ratio": 10.583333333333334,
+        "late_births": 92,
+        "mean_gaps_per_track": 6.299212598425197,
+        "detections": 3753
+      },
+      "fragmentation_identical_across_runs": true,
+      "output_tracks_identical_across_runs": true,
+      "timing_summary": {
+        "wall_seconds": {
+          "median": 1.3964232080616057,
+          "min": 1.3498842080589384,
+          "max": 1.4820477499160916,
+          "values": [
+            1.3498842080589384,
+            1.4820477499160916,
+            1.3964232080616057
+          ]
+        },
+        "wall_ms_per_video_frame": {
+          "median": 4.231585478974563,
+          "min": 4.090558206239208,
+          "max": 4.49105378762452,
+          "values": [
+            4.090558206239208,
+            4.49105378762452,
+            4.231585478974563
+          ]
+        },
+        "tracker_seconds": {
+          "median": 1.191982404096052,
+          "min": 1.169310197699815,
+          "max": 1.246971330139786,
+          "values": [
+            1.169310197699815,
+            1.246971330139786,
+            1.191982404096052
+          ]
+        },
+        "tracker_ms_per_frame": {
+          "median": 3.612067891200158,
+          "min": 3.543364235453985,
+          "max": 3.778701000423594,
+          "values": [
+            3.543364235453985,
+            3.778701000423594,
+            3.612067891200158
+          ]
+        }
+      }
+    }
+  ],
+  "preservation": {
+    "existing_cache_and_result_files_checked": 39,
+    "all_existing_cache_and_result_files_unchanged": true,
+    "archived_result_hashes": {
+      "results/eval.json": "b769db287f2c384d641292bf20e9e9136d4dd7708722dff4fb59c7c8e55a5cd5",
+      "results/eval.md": "f3885a7f205a56ff74a62397de166e86b641df60c6c4032246f6e3a7a5d1fcae",
+      "results/research/baseline.json": "2bc72dad4792a79de88a94c1f549f244f06603ed6601b03b89f239737b96fcee",
+      "results/track_run.log": "1863482a6dc65a2e7e159a347c48176e98a0d0cd56c3d4362c0ccd8cfd655aa2",
+      "results/track_stats.jsonl": "ef799a3e9d279b8b62bcb8df14ccd8cc6134901ce55e7617ae02ac3a3822bea5",
+      "results/tracker_benchmark.jsonl": "f466f7ab46a53cb579834503845f91d5ded434e3027bae9a4f505c24c0a3e1b2",
+      "results/train.log": "29f6fdab4f87b8ce2b5b7a35ae4f24a51c1730617638109326a9370dbaf3a751"
+    },
+    "existing_archive_append_used": false,
+    "output_policy": "Create new file exclusively; refuse overwrite."
+  },
+  "limitations": [
+    "No ground-truth identity annotations; no identity accuracy, IDF1, MOTA, HOTA or measured switch claims.",
+    "Fewer tracks or lower fragmentation proxy can also result from missed players or incorrect merges.",
+    "Single short clip and one detector; no generalization claim or statistical significance.",
+    "Fresh wall-clock measurements depend on machine load, library versions and threading; three balanced repetitions reduce but do not eliminate noise.",
+    "No appearance ReID, ROI, or track-buffer sweep; only tracker type/GMC vary.",
+    "Detector cache generated under explicit imgsz640 request, rather than relabelling existing1280 detections."
+  ]
+}

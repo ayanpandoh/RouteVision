@@ -1,0 +1,30 @@
+{
+  "play_type": "unknown",
+  "split_group": "source-id",
+  "split": "unassigned",
+  "events": {},
+  "annotation": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "receiver_id": null,
+    "receiver_evidence": null,
+    "route_label": null,
+    "route_evidence": null,
+    "label_origin": null,
+    "trajectory_csv": null
+  },
+  "review": {
+    "reviewed_frames": [],
+    "continuous_view": null,
+    "receiver_visible_snap_to_arrival": null,
+    "timing_verified": null,
+    "notes": ""
+  },
+  "calibration": {
+    "quality": "unreviewed",
+    "holdout_error_yards": null,
+    "valid_frame_interval": null,
+    "evidence": null,
+    "camera_motion_reviewed": false
+  }
+}

@@ -1,0 +1,5 @@
+{"clip":"data/videos/Jefferson_replays_3m18_5m29.mp4","fps":29.97,"frames":3927,
+ "method":"mean abs frame difference and phase-correlation camera shift on 320x180 grayscale, sampled every 10-25 frames; contact sheets jefferson_contact*.jpg",
+ "finding":"No continuous live elevated replay exists in this cut. Wide elevated segments (about 380-1210 and 1380-2080) have frame difference about 0.0-0.3: frozen frames with telestrator drawings, so players do not move. Live motion appears only in short, moving-camera, tight segments (about 2425-2525, 2700-2915, 3050-3125) where the camera pans and few yard lines or numbers are visible. Studio and sideline shots fill the rest.",
+ "consequence":"A route trajectory cannot be extracted or physically calibrated from this clip. A frozen wide frame could support a pre-snap alignment snapshot only.",
+ "status":"calibration not performed; no physical metrics produced"}

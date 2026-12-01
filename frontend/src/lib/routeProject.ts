@@ -1,0 +1,7 @@
+export type Landmark = {pixel:[number,number];field:[number,number]}
+export type Observation = {frame:number;role:'receiver'|'defender';pixel?:[number,number]|null;field?:[number,number]|null}
+export type View = {id:string;name:string;clip:string;start:number;end:number;anchors:{frame:number;time:number}[];alignment_confirmed:boolean;calibrations:{frame:number;points:Landmark[]}[];observations:Observation[];links:{analysis:string;track:number;role:'receiver'|'defender';start:number;end:number}[];interpolate_calibration:boolean;max_calibration_gap:number;notes:string}
+export type Project = {name:string;views:View[]}
+export type Sample = {time:number;view:string;frame:number;role:'receiver'|'defender';x:number;y:number;method:string}
+export type Graphic = {quality_validated?:boolean;name:string;views?:{id:string;name:string;clip:string;anchors:{frame:number;time:number}[];alignment_confirmed:boolean}[];samples:Sample[];separation:{time:number;view:string;frame:number;yards:number;method:string}[];conflicts:{time:number;role:string;views:string[]}[];warnings:string[];experimental:boolean}
+export async function request<T>(url:string,method='GET',body?:unknown):Promise<T>{const r=await fetch(url,{method,headers:{'Content-Type':'application/json'},body:body===undefined?undefined:JSON.stringify(body)});if(!r.ok){let message=r.statusText;try{const e=await r.json();message=typeof e.detail==='string'?e.detail:JSON.stringify(e.detail)}catch{}throw Error(message)}return r.json()}

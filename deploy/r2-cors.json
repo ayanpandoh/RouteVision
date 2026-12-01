@@ -1,0 +1,1 @@
+[{ "AllowedOrigins": ["https://your-project.vercel.app", "http://localhost:5173"], "AllowedMethods": ["PUT", "GET"], "AllowedHeaders": ["content-type"], "MaxAgeSeconds": 600 }]

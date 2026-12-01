@@ -1,0 +1,21 @@
+{
+  "note": "v2: bottom edge widened (0.80/0.78) because the handheld camera tilts; v1 (bottom 0.70) dropped real on-field players at frame 60. Static polygon: still only approximate on a moving camera.",
+  "include": [
+    [
+      0.0,
+      0.455
+    ],
+    [
+      1.0,
+      0.43
+    ],
+    [
+      1.0,
+      0.78
+    ],
+    [
+      0.0,
+      0.8
+    ]
+  ]
+}

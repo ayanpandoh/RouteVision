@@ -1,0 +1,72 @@
+{
+  "reviewed_at": "2026-11-30",
+  "method": "Normal browser player and screenshot inspection; no stream extraction, local footage acquisition, or paywall bypass.",
+  "browser_review_count": 12,
+  "source_reviews": [
+    {
+      "source_id": "jefferson-buffalo-flagship",
+      "player_duration_seconds": 466,
+      "sampled_source_times_seconds": [
+        139,
+        186,
+        201,
+        216,
+        233,
+        248,
+        279,
+        372
+      ],
+      "observations": {
+        "139": "End-zone/line view; not a full receiver route view.",
+        "186": "Studio presenter.",
+        "201": "Broadcast quarterback close-up with fourth-down grab caption.",
+        "216": "Elevated pre-snap field view with Jefferson name card, yellow circles and coaching overlay.",
+        "233": "Studio presenters.",
+        "248": "Wide elevated downfield view with target circle; field lines and hashes visible.",
+        "279": "Close sideline/defender replay; unsuitable for whole-field calibration.",
+        "372": "Elevated pre-snap field view with drawn route arrows; overtime discussion in caption."
+      },
+      "suggested_manual_search_interval_seconds": [
+        198,
+        329
+      ],
+      "interval_basis": "Public transcript fourth-and-18 discussion, not verified continuous play boundaries.",
+      "qualification": "unqualified; rights, local delivery, exact cuts, timebase, events, identity trajectory and independent calibration pending"
+    },
+    {
+      "source_id": "diggs-alternative",
+      "player_duration_seconds": 404,
+      "sampled_source_times_seconds": [
+        202,
+        323
+      ],
+      "observations": {
+        "202": "Press conference.",
+        "323": "Locker room; Diggs jersey visible."
+      },
+      "qualification": "unqualified; edited narrative, no continuous play reviewed"
+    },
+    {
+      "source_id": "adams-uewx1fzdwig",
+      "player_duration_seconds": 1037,
+      "sampled_source_times_seconds": [
+        6
+      ],
+      "observations": {
+        "6": "Close broadcast catch/end-zone view; receiver beginning not shown in this sample."
+      },
+      "qualification": "unqualified; unordered career compilation, rights and play provenance pending"
+    },
+    {
+      "source_id": "nabers-eleb685yxu4",
+      "player_duration_seconds": 365,
+      "sampled_source_times_seconds": [
+        4
+      ],
+      "observations": {
+        "4": "Wide elevated on-field view with players and yard markings; NFLStudy watermark, page publisher Goonz Hockey."
+      },
+      "qualification": "unqualified; individual route intervals and labels not reviewed"
+    }
+  ]
+}

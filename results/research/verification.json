@@ -1,0 +1,84 @@
+{
+  "recorded_utc": "2026-11-30T23:55:33.732372+00:00",
+  "scope": "Final verified route-research expansion checkpoint; full original expansion remains incomplete.",
+  "python": {
+    "command": ".venv/bin/python -m pytest -q --junitxml=results/research/tests.xml",
+    "exit_code": 0,
+    "passed": 235,
+    "skipped": 1,
+    "deselected": 1,
+    "failures": 0,
+    "errors": 0,
+    "duration_s": 19.978,
+    "skipped_reason": "Optional motmetrics cross-check dependency absent",
+    "deselected_reason": "pytest.ini excludes slow model download/training smoke test",
+    "warning": "Starlette TestClient httpx deprecation",
+    "evidence": "results/research/tests.xml"
+  },
+  "frontend": {
+    "test_command": "npm --prefix frontend test",
+    "exit_code": 0,
+    "passed": 30,
+    "files_passed": 8,
+    "build_command": "npm --prefix frontend run build",
+    "build_exit_code": 0,
+    "typescript_checked": true,
+    "production_bundle_built": true
+  },
+  "live_api": {
+    "restarted_with_latest_code": true,
+    "bind": "127.0.0.1:8000",
+    "observed_http_200": [
+      "/api/health",
+      "/api/routes/status",
+      "/api/routes/library?offset=0&limit=100",
+      "/api/routes/reference?id=bdb2021-week2:2018091300:1090:2552586"
+    ]
+  },
+  "visual_qa": {
+    "inspected": [
+      "NFL library filters, route visualization, source metadata and replay at 1440x900",
+      "Research results including frozen Week 2 table at 1440x900",
+      "Analyze footage controls and calibration unavailable state at 1920x1080"
+    ],
+    "screenshots": [
+      {
+        "path": "docs/qa/route-lab-library-1440.png",
+        "sha256": "138815cdf867fd4f991c991b011d0c4fac92b14bca27b88dad948179595d9863"
+      },
+      {
+        "path": "docs/qa/route-lab-results-1440.png",
+        "sha256": "6ab3245896eec165400f367cb98f11c31762233a8c6d723e69971c49001931c2"
+      },
+      {
+        "path": "docs/qa/route-lab-analysis-1920.png",
+        "sha256": "fe28bac64cc882718c31f2a3168b41cfae9e2d48f7c4e3fb96799c92307afb5e"
+      }
+    ],
+    "viewport_override_reset": true,
+    "limitations": [
+      "No comprehensive fresh mobile or every-screen QA after the latest expansion."
+    ]
+  },
+  "preserved_detector_evaluation": {
+    "path": "results/eval.json",
+    "sha256": "b769db287f2c384d641292bf20e9e9136d4dd7708722dff4fb59c7c8e55a5cd5"
+  },
+  "actual_run_evidence": [
+    "results/research/obj_tracker_benchmark.json",
+    "results/research/production_demo.json",
+    "results/research/obj_clip_pipeline.json",
+    "results/research/routes/model_evaluation.json",
+    "results/research/routes/week2_evaluation.json"
+  ],
+  "remaining_limits": [
+    "Official BDB 2025 data withdrawn; no 2025 CSV training.",
+    "No real video identity or route-accuracy benchmark.",
+    "Zero qualified fully annotated spatial video clips.",
+    "OBJ physical analytics correctly withheld without independent calibration proof.",
+    "No independent separate-season route evaluation.",
+    "Historical route welcome sample is a separate play from featured OBJ footage."
+  ],
+  "handoff": "CLAUDE_HANDOFF.md",
+  "environment_snapshot": "results/research/environment-freeze.txt"
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "units": {
+    "position": "yards",
+    "time": "seconds"
+  },
+  "normalization": "first observed post-snap origin; X reflected by offense direction; Y inward toward midfield from starting sideline",
+  "sampling_hz": 10,
+  "max_interpolation_gap_s": 0.3,
+  "endpoint": "min(pass_release,snap+4.6seconds); intention unknown",
+  "channels": [
+    "upfield_yd",
+    "inward_yd",
+    "vx_yps",
+    "vy_yps",
+    "speed_yps",
+    "accel_yps2",
+    "observed"
+  ],
+  "masks": "invalid positions zero-filled with observation channel; packed GRU avoids trailing padding",
+  "gru_hidden": 48,
+  "epochs": 18,
+  "seed": 42,
+  "training_source_sha256": "2246c893046d662fbfbf7d0c97475e10f566e043729bb2fc179ad80f8304005a",
+  "selected_on": "validation macro F1",
+  "temperature_and_threshold": "validation only",
+  "model_files": {
+    "gru.pt": "0743791a0cf258514f8b02edb665c8a6a901862580806205932159290c606e0d",
+    "models.joblib": "928c4522b2997e9edd5e2588959054ceb4b315eb724d32259d94742eac8e0742"
+  },
+  "versions": {
+    "torch": "2.15.0",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "numba": "0.68.1"
+  },
+  "limitations": [
+    "No separate-season test: 2025 host withdrew dataset.",
+    "No video-derived ground-truth route evaluation.",
+    "Only two held-out games in Week1; confidence may vary by game.",
+    "DTW uses 12 exemplars per class, not exhaustive nearest neighbor."
+  ]
+}

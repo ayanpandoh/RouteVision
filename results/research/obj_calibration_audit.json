@@ -1,0 +1,220 @@
+{
+  "calibration_frame": 0,
+  "calibration_id": "79fe7a5338e7882b1f8baf9baf9a7423f16c65997a846971cdb99c32014a9466",
+  "camera_id": "tracks_df557d5ff3f0",
+  "field_bounds": [
+    0.0,
+    120.0,
+    0.0,
+    53.333333333333336
+  ],
+  "fit_landmarks": [
+    {
+      "field": [
+        50.0,
+        0.0
+      ],
+      "name": "fit-0",
+      "pixel": [
+        306.0,
+        8.0
+      ],
+      "provenance": "manual"
+    },
+    {
+      "field": [
+        60.0,
+        0.0
+      ],
+      "name": "fit-1",
+      "pixel": [
+        489.0,
+        9.0
+      ],
+      "provenance": "manual"
+    },
+    {
+      "field": [
+        50.0,
+        23.5833
+      ],
+      "name": "fit-2",
+      "pixel": [
+        264.0,
+        126.0
+      ],
+      "provenance": "manual"
+    },
+    {
+      "field": [
+        60.0,
+        23.5833
+      ],
+      "name": "fit-3",
+      "pixel": [
+        487.0,
+        130.0
+      ],
+      "provenance": "manual"
+    },
+    {
+      "field": [
+        50.0,
+        29.75
+      ],
+      "name": "fit-4",
+      "pixel": [
+        248.0,
+        169.0
+      ],
+      "provenance": "manual"
+    },
+    {
+      "field": [
+        60.0,
+        29.75
+      ],
+      "name": "fit-5",
+      "pixel": [
+        485.0,
+        173.0
+      ],
+      "provenance": "manual"
+    }
+  ],
+  "fit_residual_yd": {
+    "count": 6,
+    "invalid_names": [],
+    "max": 0.13052115223846003,
+    "mean": 0.09335531708503945,
+    "names": [
+      "fit-0",
+      "fit-1",
+      "fit-2",
+      "fit-3",
+      "fit-4",
+      "fit-5"
+    ],
+    "per_landmark": [
+      0.13052115223846003,
+      0.10886762905960297,
+      0.12287440363294809,
+      0.03159962235036884,
+      0.09327464597749553,
+      0.07299444925136127
+    ],
+    "rmse": 0.09917403578498578
+  },
+  "gate": {
+    "passed": false,
+    "reasons": [
+      "insufficient_holdout",
+      "holdout_not_independent",
+      "review_required"
+    ]
+  },
+  "geometry": {
+    "field_axis_ratio": 0.39000358727353407,
+    "field_hull": [
+      [
+        50.0,
+        0.0
+      ],
+      [
+        60.0,
+        0.0
+      ],
+      [
+        60.0,
+        29.75
+      ],
+      [
+        50.0,
+        29.75
+      ]
+    ],
+    "field_hull_area_yd2": 297.5,
+    "field_span_yd": [
+      10.0,
+      29.75
+    ],
+    "image_hull_fraction": 0.14878689236111112,
+    "pixel_axis_ratio": 0.6265145442135409,
+    "pixel_hull": [
+      [
+        248.0,
+        169.0
+      ],
+      [
+        306.0,
+        8.0
+      ],
+      [
+        489.0,
+        9.0
+      ],
+      [
+        487.0,
+        130.0
+      ],
+      [
+        485.0,
+        173.0
+      ]
+    ],
+    "pixel_hull_area_px2": 34280.5,
+    "pixel_span": [
+      241.0,
+      165.0
+    ]
+  },
+  "holdout_error_yd": {
+    "count": 0,
+    "invalid_names": [],
+    "max": null,
+    "mean": null,
+    "names": [],
+    "per_landmark": [],
+    "rmse": null
+  },
+  "holdout_independent": false,
+  "holdout_landmarks": [],
+  "holdout_projection_flags": [],
+  "homography": [
+    [
+      0.001960178749017811,
+      0.004212297696659814,
+      1.0
+    ],
+    [
+      -4.920621729068688e-05,
+      0.008112814692131511,
+      -0.048609264070368925
+    ],
+    [
+      2.140585536557872e-06,
+      7.01433850828421e-05,
+      0.03153593958725334
+    ]
+  ],
+  "image_size": [
+    640,
+    360
+  ],
+  "max_landmark_sigma_yd": 0.24860568377383765,
+  "record_id": "bb8b626201b9766daf9ae85865399ecd3c1d4c736c6e749e4ebe1fc18584e4f6",
+  "review": null,
+  "schema_version": 1,
+  "thresholds": {
+    "horizon_margin_px": 2.0,
+    "max_holdout_error_yd": 1.5,
+    "max_holdout_rmse_yd": 0.75,
+    "max_local_sigma_yd": 1.0,
+    "max_reviewed_interval_frames": 300,
+    "min_axis_ratio": 0.01,
+    "min_field_hull_area_yd2": 10.0,
+    "min_holdout": 3,
+    "min_image_hull_fraction": 0.01,
+    "pixel_sigma_px": 1.0
+  }
+}

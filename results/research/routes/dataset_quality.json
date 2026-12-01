@@ -1,0 +1,147 @@
+{
+  "source_schemas": {
+    "games.csv": {
+      "columns": [
+        "gameId",
+        "gameDate",
+        "gameTimeEastern",
+        "homeTeamAbbr",
+        "visitorTeamAbbr",
+        "week"
+      ],
+      "bytes": 10451
+    },
+    "players.csv": {
+      "columns": [
+        "nflId",
+        "height",
+        "weight",
+        "birthDate",
+        "collegeName",
+        "position",
+        "displayName"
+      ],
+      "bytes": 71358
+    },
+    "plays.csv": {
+      "columns": [
+        "gameId",
+        "playId",
+        "playDescription",
+        "quarter",
+        "down",
+        "yardsToGo",
+        "possessionTeam",
+        "playType",
+        "yardlineSide",
+        "yardlineNumber",
+        "offenseFormation",
+        "personnelO",
+        "defendersInTheBox",
+        "numberOfPassRushers",
+        "personnelD",
+        "typeDropback",
+        "preSnapVisitorScore",
+        "preSnapHomeScore",
+        "gameClock",
+        "absoluteYardlineNumber",
+        "penaltyCodes",
+        "penaltyJerseyNumbers",
+        "passResult",
+        "offensePlayResult",
+        "playResult",
+        "epa",
+        "isDefensivePI"
+      ],
+      "bytes": 4979613
+    },
+    "week1.csv": {
+      "columns": [
+        "time",
+        "x",
+        "y",
+        "s",
+        "a",
+        "dis",
+        "o",
+        "dir",
+        "event",
+        "nflId",
+        "displayName",
+        "jerseyNumber",
+        "position",
+        "frameId",
+        "team",
+        "gameId",
+        "playId",
+        "playDirection",
+        "route"
+      ],
+      "bytes": 125378352
+    }
+  },
+  "raw_rows": 986022,
+  "missing_values": {
+    "time": 0,
+    "x": 0,
+    "y": 0,
+    "s": 0,
+    "a": 0,
+    "dis": 0,
+    "o": 66913,
+    "dir": 66913,
+    "event": 908315,
+    "nflId": 66913,
+    "displayName": 0,
+    "jerseyNumber": 66913,
+    "position": 66913,
+    "frameId": 0,
+    "team": 0,
+    "gameId": 0,
+    "playId": 0,
+    "playDirection": 0,
+    "route": 712708
+  },
+  "excluded": {
+    "no_observed_pass_release": 68
+  },
+  "direction_inferred_plays": 0,
+  "dataset": "bdb2021",
+  "canonical_rows": 134544,
+  "trajectories": 4822,
+  "labeled_trajectories": 4226,
+  "games": 13,
+  "seasons": [
+    2018
+  ],
+  "class_distribution": {
+    "GO": 880,
+    "HITCH": 610,
+    "nan": 596,
+    "FLAT": 566,
+    "OUT": 439,
+    "CROSS": 374,
+    "IN": 322,
+    "POST": 289,
+    "SLANT": 229,
+    "SCREEN": 169,
+    "ANGLE": 167,
+    "CORNER": 154,
+    "WHEEL": 27
+  },
+  "observed_label_mapping": {
+    "HITCH": "HITCH",
+    "OUT": "OUT",
+    "FLAT": "FLAT",
+    "CROSS": "CROSS",
+    "GO": "GO",
+    "SLANT": "SLANT",
+    "SCREEN": "SCREEN",
+    "CORNER": "CORNER",
+    "IN": "IN",
+    "ANGLE": "ANGLE",
+    "POST": "POST",
+    "WHEEL": "WHEEL"
+  },
+  "label_prerequisite": null
+}

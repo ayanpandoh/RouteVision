@@ -1,0 +1,14 @@
+{
+  "tracking_csv": "data/cache/tracks_929552c7f126.csv",
+  "route": {
+    "available": false,
+    "reason": "Independent holdout landmarks and a reviewed camera interval are required before physical route analysis.",
+    "calibration_required": true,
+    "classification": {
+      "label": "UNKNOWN",
+      "available": false
+    },
+    "metrics": null,
+    "historical": []
+  }
+}

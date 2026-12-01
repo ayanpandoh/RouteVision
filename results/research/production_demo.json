@@ -1,0 +1,22 @@
+{
+  "source_video": "data/videos/NFL_OBJ_Cowboys_2014.mp4",
+  "tracking_csv": "data/cache/tracks_df557d5ff3f0.csv",
+  "annotated_video": "data/cache/obj_research_demo.mp4",
+  "frames": 96,
+  "selected_tracker_id": 1,
+  "verified_nfl_identity": null,
+  "calibration_gate": {
+    "passed": false,
+    "reasons": [
+      "insufficient_holdout",
+      "holdout_not_independent",
+      "review_required"
+    ]
+  },
+  "physical_route_analytics": null,
+  "route_classification": {
+    "label": "UNKNOWN",
+    "reason": "Independent holdout calibration absent; no route inferred from pixels"
+  },
+  "flagship_status": "Existing OBJ detection/tracking demonstration. Jefferson candidate is not a qualified calibrated flagship."
+}

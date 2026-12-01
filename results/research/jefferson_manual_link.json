@@ -1,0 +1,25 @@
+{
+  "analysis": "tracks_1eff3a5c0001",
+  "player": "Justin Jefferson (#18), identified visually",
+  "track_id": 1000,
+  "segments": {
+    "tracker_6": [
+      0,
+      41
+    ],
+    "tracker_117": [
+      44,
+      63
+    ],
+    "recovered_low_conf_detections": [
+      64,
+      97
+    ],
+    "tracker_585": [
+      98,
+      110
+    ]
+  },
+  "recovered_confidence_min": 0.03610731661319733,
+  "method": "Gap boxes are YOLO detections at conf>=0.03 nearest the straight line between track 117 end and track 585 start (within 140 px); continuity was visually reviewed on frames 63-110. Human-assisted link, not verified identity."
+}

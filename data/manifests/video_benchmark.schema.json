@@ -1,0 +1,514 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://routevision.local/schemas/video-benchmark-v1",
+  "title": "RouteVisionAI video benchmark curation v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "researched_at": {
+      "type": "string"
+    },
+    "frame_convention": {
+      "const": "zero_based_local_asset_end_exclusive"
+    },
+    "policy": {
+      "type": "object",
+      "properties": {
+        "max_holdout_error_yards": {
+          "type": "number",
+          "minimum": 0
+        },
+        "max_trajectory_gap_frames": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "max_holdout_error_yards",
+        "max_trajectory_gap_frames",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "kind": {
+            "enum": [
+              "video",
+              "dataset",
+              "reference",
+              "unresolved_request"
+            ]
+          },
+          "publisher": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "verification": {
+            "enum": [
+              "official_page",
+              "official_index_only",
+              "publisher_metadata",
+              "local_sidecar",
+              "unverified"
+            ]
+          },
+          "checked_at": {
+            "type": "string"
+          },
+          "evidence_urls": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "rights": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "unknown",
+                  "permission_required",
+                  "verified_license",
+                  "owner_permission"
+                ]
+              },
+              "license": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "evidence_url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "reviewed_by": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "benchmark_use_allowed": {
+                "type": "boolean"
+              },
+              "redistribution_allowed": {
+                "type": "boolean"
+              },
+              "conditions": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "status",
+              "license",
+              "evidence_url",
+              "reviewed_by",
+              "benchmark_use_allowed",
+              "redistribution_allowed",
+              "conditions"
+            ],
+            "additionalProperties": false
+          },
+          "acquisition": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "local_present",
+                  "blocked_permission",
+                  "blocked_unverified",
+                  "reference_only",
+                  "authorized_direct_file_available"
+                ]
+              },
+              "prerequisites": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "autoacquire_allowed": {
+                "type": "boolean"
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "status",
+              "prerequisites",
+              "autoacquire_allowed",
+              "notes"
+            ],
+            "additionalProperties": false
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "url",
+          "kind",
+          "publisher",
+          "verification",
+          "checked_at",
+          "evidence_urls",
+          "rights",
+          "acquisition",
+          "notes"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "container_frame_count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "fps": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "width": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "height": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "duration_seconds_estimate": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "timing_basis": {
+            "type": "string"
+          },
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "path",
+          "sha256",
+          "bytes",
+          "container_frame_count",
+          "fps",
+          "width",
+          "height",
+          "duration_seconds_estimate",
+          "timing_basis",
+          "source_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "clips": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "source_id": {
+            "type": "string"
+          },
+          "asset_id": {
+            "type": "string"
+          },
+          "start_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_frame_exclusive": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "play_type": {
+            "enum": [
+              "unknown",
+              "pass",
+              "kickoff",
+              "run",
+              "practice"
+            ]
+          },
+          "status": {
+            "enum": [
+              "needs_annotation",
+              "rejected_scope",
+              "qualified"
+            ]
+          },
+          "split_group": {
+            "type": "string",
+            "minLength": 1
+          },
+          "split": {
+            "enum": [
+              "unassigned",
+              "train",
+              "validation",
+              "test"
+            ]
+          },
+          "events": {
+            "type": "object",
+            "properties": {
+              "snap": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "throw": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "arrival": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "annotation": {
+            "type": "object",
+            "properties": {
+              "reviewer": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "reviewed_at": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "receiver_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "receiver_evidence": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "route_label": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "route_evidence": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "label_origin": {
+                "enum": [
+                  null,
+                  "manual_frame_review",
+                  "publisher_claim",
+                  "model_prediction"
+                ]
+              },
+              "trajectory_csv": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "reviewer",
+              "reviewed_at",
+              "receiver_id",
+              "receiver_evidence",
+              "route_label",
+              "route_evidence",
+              "label_origin",
+              "trajectory_csv"
+            ],
+            "additionalProperties": false
+          },
+          "review": {
+            "type": "object",
+            "properties": {
+              "reviewed_frames": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "uniqueItems": true
+              },
+              "continuous_view": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "receiver_visible_snap_to_arrival": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "timing_verified": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "reviewed_frames",
+              "continuous_view",
+              "receiver_visible_snap_to_arrival",
+              "timing_verified",
+              "notes"
+            ],
+            "additionalProperties": false
+          },
+          "calibration": {
+            "type": "object",
+            "properties": {
+              "quality": {
+                "enum": [
+                  "unreviewed",
+                  "unusable",
+                  "fit_only",
+                  "independently_checked"
+                ]
+              },
+              "holdout_error_yards": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "valid_frame_interval": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "evidence": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "camera_motion_reviewed": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "quality",
+              "holdout_error_yards",
+              "valid_frame_interval",
+              "evidence",
+              "camera_motion_reviewed"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "source_id",
+          "asset_id",
+          "start_frame",
+          "end_frame_exclusive",
+          "play_type",
+          "status",
+          "split_group",
+          "split",
+          "events",
+          "annotation",
+          "review",
+          "calibration"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "researched_at",
+    "frame_convention",
+    "policy",
+    "sources",
+    "assets",
+    "clips"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,27 @@
+{
+  "reviewed_at": "2026-11-30",
+  "method": "OpenCV sequential reads until first decode failure; distinct from container frame estimates.",
+  "clips": [
+    {
+      "clip_id": "obj-live",
+      "container_frames": 330,
+      "sequential_decoded_frames": 330
+    },
+    {
+      "clip_id": "obj-replay",
+      "container_frames": 175,
+      "sequential_decoded_frames": 175
+    },
+    {
+      "clip_id": "baker-kickoff",
+      "container_frames": 943,
+      "sequential_decoded_frames": 941
+    },
+    {
+      "clip_id": "ridley-practice",
+      "container_frames": 180,
+      "sequential_decoded_frames": 180
+    }
+  ],
+  "note": "Baker has 941 readable frames although the container estimates 943. Its manifest clip end is 941. Random seek sample 942 failed; no claim of reviewing those final two nominal frames."
+}

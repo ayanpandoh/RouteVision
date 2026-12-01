@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "weights": "yolo11s.pt",
+    "split": "test",
+    "imgsz": 640,
+    "precision": 0.44611625959953705,
+    "recall": 0.6372549019607843,
+    "mAP50": 0.46502232569842333,
+    "mAP50_95": 0.24450013124519798
+  },
+  "finetuned": {
+    "weights": "/Users/Ayan/Desktop/Projects/RouteVisionAI/runs/detect/runs/stage2/weights/best.pt",
+    "split": "test",
+    "imgsz": 640,
+    "precision": 0.9066444074038988,
+    "recall": 0.9117647058823529,
+    "mAP50": 0.9429270047472155,
+    "mAP50_95": 0.5400222010081159
+  }
+}

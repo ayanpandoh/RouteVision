@@ -1,0 +1,21 @@
+{
+  "bdb2025": {
+    "status": "withdrawn_by_host",
+    "available_files": [
+      "README"
+    ],
+    "official_notice": "The dataset for this competition has been removed at the request of the host.",
+    "source": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2025/data"
+  },
+  "bdb2021": {
+    "status": "acquired",
+    "files": [
+      "games.csv",
+      "plays.csv",
+      "players.csv",
+      "week1.csv",
+      "week2.csv"
+    ],
+    "rules": "Accepted in user-approved enrollment flow; non-commercial educational use; raw data must not be redistributed."
+  }
+}

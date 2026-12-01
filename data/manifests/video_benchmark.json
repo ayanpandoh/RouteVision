@@ -1,0 +1,1461 @@
+{
+  "schema_version": "1.0",
+  "researched_at": "2026-11-30",
+  "frame_convention": "zero_based_local_asset_end_exclusive",
+  "policy": {
+    "max_holdout_error_yards": 2.0,
+    "max_trajectory_gap_frames": 5,
+    "notes": "Provisional curation thresholds, not measured model accuracy. Full-interval independent calibration check required. Same play/camera variants share a split_group; assign groups atomically before model evaluation."
+  },
+  "sources": [
+    {
+      "id": "rams-kupp-49ers-2019",
+      "title": "Kupp TD / Ramsey interception vs 49ers",
+      "url": "https://www.therams.com/video/all-22-cooper-kupp-td-jalen-ramsey-int-vs-49ers",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-cooper-kupp-td-jalen-ramsey-int-vs-49ers",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Destination page fetched successfully."
+    },
+    {
+      "id": "rams-kupp-cardinals-2019",
+      "title": "Kupp touchdown / Rapp pick-six, Week 13",
+      "url": "https://www.therams.com/video/all-22-breaking-down-the-rams-win-over-the-cardinals",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-breaking-down-the-rams-win-over-the-cardinals",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Destination page fetched successfully."
+    },
+    {
+      "id": "rams-everett-seattle-2019",
+      "title": "Everett 30-yard catch / Gurley TD vs Seattle",
+      "url": "https://www.therams.com/video/all-22-gerald-everett-s-30-yard-catch-and-todd-gurley-s-td-vs-seattle",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-gerald-everett-s-30-yard-catch-and-todd-gurley-s-td-vs-seattle",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Destination page fetched successfully."
+    },
+    {
+      "id": "rams-woods-kc",
+      "title": "Woods touchdown catch against Kansas City",
+      "url": "https://www.therams.com/video/all-22-woods-td-catch-against-kansas-city",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_index_only",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-woods-td-catch-against-kansas-city",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Official index linked it; destination fetch returned cache miss."
+    },
+    {
+      "id": "rams-kupp-saints",
+      "title": "Kupp touchdown vs Saints, Week 9",
+      "url": "https://www.therams.com/video/all-22-kupp-s-touchdown-vs-saints-in-week-9",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_index_only",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-kupp-s-touchdown-vs-saints-in-week-9",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Official index linked it; destination fetch returned cache miss."
+    },
+    {
+      "id": "rams-cooks-saints",
+      "title": "Cooks touchdown vs Saints, Week 9",
+      "url": "https://www.therams.com/video/all-22-cooks-touchdown-vs-saints-in-week-9",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_index_only",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-cooks-touchdown-vs-saints-in-week-9",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Official index linked it; destination fetch returned cache miss."
+    },
+    {
+      "id": "rams-woods-vikings",
+      "title": "Robert Woods touchdown",
+      "url": "https://www.therams.com/video/all-22-robert-woods-td",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-robert-woods-td",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Destination page fetched successfully."
+    },
+    {
+      "id": "rams-kupp-70",
+      "title": "Kupp 70-yard touchdown",
+      "url": "https://www.therams.com/video/all-22-cooper-kupp-s-70-yard-td",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-cooper-kupp-s-70-yard-td",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Destination page fetched successfully."
+    },
+    {
+      "id": "rams-woods-falcons-38",
+      "title": "Woods 38-yard reception vs Falcons",
+      "url": "https://www.therams.com/video/all-22-breaking-down-woods-incredible-38-yard-reception-vs-falcons-20230063",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-breaking-down-woods-incredible-38-yard-reception-vs-falcons-20230063",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Destination page fetched successfully."
+    },
+    {
+      "id": "rams-kupp-falcons-14",
+      "title": "Kupp 14-yard TD vs Falcons",
+      "url": "https://www.therams.com/video/all-22-breaking-down-kupp-s-14-yard-td-against-falcons-20230055",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-breaking-down-kupp-s-14-yard-td-against-falcons-20230055",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Destination page fetched successfully."
+    },
+    {
+      "id": "rams-kupp-titans",
+      "title": "Kupp go-ahead touchdown vs Titans",
+      "url": "https://www.therams.com/video/all-22-breaking-down-kupp-s-go-ahead-td-against-titans-20149158",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-breaking-down-kupp-s-go-ahead-td-against-titans-20149158",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Destination page fetched successfully."
+    },
+    {
+      "id": "rams-higbee-saints",
+      "title": "Higbee long reception vs Saints",
+      "url": "https://www.therams.com/video/all-22-higbee-hauls-in-long-pass-shrugs-off-saints-defenders-19865042",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-higbee-hauls-in-long-pass-shrugs-off-saints-defenders-19865042",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Destination page fetched successfully."
+    },
+    {
+      "id": "rams-reynolds-first",
+      "title": "Reynolds first career touchdown",
+      "url": "https://www.therams.com/video/all-22-breaking-down-reynolds-first-career-td-19864959",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_index_only",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-breaking-down-reynolds-first-career-td-19864959",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Official index linked it; destination fetch returned cache miss."
+    },
+    {
+      "id": "rams-woods-giants",
+      "title": "Woods first touchdown vs Giants",
+      "url": "https://www.therams.com/video/all-22-robert-woods-speeds-by-giants-for-first-td-19724567",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-robert-woods-speeds-by-giants-for-first-td-19724567",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Destination page fetched successfully."
+    },
+    {
+      "id": "rams-watkins-49ers",
+      "title": "Sammy Watkins vs 49ers",
+      "url": "https://www.therams.com/video/all-22-sammy-watkins-vs-49ers-19458646",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-sammy-watkins-vs-49ers-19458646",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Destination page fetched successfully."
+    },
+    {
+      "id": "rams-kupp-colts",
+      "title": "Cooper Kupp vs Colts",
+      "url": "https://www.therams.com/video/all-22-cooper-kupp-vs-colts-19363789",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-cooper-kupp-vs-colts-19363789",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Destination page fetched successfully."
+    },
+    {
+      "id": "rams-reynolds-chargers",
+      "title": "Reynolds touchdown vs Chargers",
+      "url": "https://www.therams.com/video/all-22-josh-reynolds-td-vs-chargers-19282519",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-josh-reynolds-td-vs-chargers-19282519",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Destination page fetched successfully."
+    },
+    {
+      "id": "rams-kupp-23",
+      "title": "Kupp 23-yard touchdown",
+      "url": "https://www.therams.com/video/all-22-kupp-s-23-yard-td-catch-19241187",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-kupp-s-23-yard-td-catch-19241187",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Destination page fetched successfully."
+    },
+    {
+      "id": "rams-britt-falcons",
+      "title": "Goff to Britt vs Falcons",
+      "url": "https://www.therams.com/video/all-22-goff-to-britt-vs-falcons-18266488",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_index_only",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-goff-to-britt-vs-falcons-18266488",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Official index linked it; destination fetch returned cache miss."
+    },
+    {
+      "id": "rams-britt-66",
+      "title": "Kenny Britt 66-yard catch",
+      "url": "https://www.therams.com/video/all-22-kenny-britt-s-big-66-yard-catch-18219135",
+      "kind": "video",
+      "publisher": "Los Angeles Rams",
+      "verification": "official_index_only",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.therams.com/video/all-22-kenny-britt-s-big-66-yard-catch-18219135",
+        "https://www.therams.com/sitemap/A"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Identifiable All-22 video listing; no frames viewed, no interval selected, no route/identity/calibration qualification. Official index linked it; destination fetch returned cache miss."
+    },
+    {
+      "id": "nabers-eleb685yxu4",
+      "title": "Malik Nabers 1st NFL Game Every Route Run All-22 View New York Giants vs Minnesota Vikings NFL 2024",
+      "url": "https://www.youtube.com/watch?v=eLeb685yxu4",
+      "kind": "video",
+      "publisher": "Goonz Hockey (current browser page)",
+      "verification": "publisher_metadata",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=eLeb685yxu4"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Normal player inspected: 6:05. Screenshot at 0:04 shows elevated wide field and NFLStudy watermark. Search index calls uploader NFLStudy; current page displays Goonz Hockey. Preserve discrepancy, do not infer ownership. No per-route intervals, route labels or rights verified."
+    },
+    {
+      "id": "adams-uewx1fzdwig",
+      "title": "Film Room - Davante Adams Career Route Cut-Ups",
+      "url": "https://www.youtube.com/watch?v=uEwx1FZDwig",
+      "kind": "video",
+      "publisher": "Long Island Wide Receiver Academy",
+      "verification": "publisher_metadata",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=uEwx1FZDwig"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Normal player inspected: 17:17. Screenshot at 0:06 shows close broadcast view of catch/end zone; description says unordered career cut-ups. Third-party publisher; permissions, per-play provenance, cuts and intervals unresolved. No route label inferred."
+    },
+    {
+      "id": "jefferson-buffalo-flagship",
+      "title": "Film with Kevin O'Connell: Inside Look at Justin Jefferson\u2019s Crazy Catch & Other Big Plays vs. Bills",
+      "url": "https://www.youtube.com/watch?v=xg4JFVaEBr4",
+      "kind": "video",
+      "publisher": "Minnesota Vikings",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=xg4JFVaEBr4"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Normal YouTube player inspected, verified Minnesota Vikings channel, duration 7:46. Eight screenshot samples reviewed at 2:19, 3:06, 3:21, 3:36, 3:53, 4:08, 4:39, 6:12. 3:36 shows elevated pre-snap view with Jefferson identification/telestration; 4:08 shows wide downfield view. Public transcript locates fourth-and-18 discussion near 3:18\u20135:29. Studio cuts, freeze frames and graphics require local segment review. No media downloaded, no continuous interval qualified, no local FPS/event indexes or route labels assigned."
+    },
+    {
+      "id": "diggs-alternative",
+      "title": "Keenum to Diggs Provides the \"Miracle in Minneapolis\" (NFC Divisional Round) | NFL Turning Point",
+      "url": "https://www.youtube.com/watch?v=T_AyI8I4O3U",
+      "kind": "video",
+      "publisher": "NFL Films",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=T_AyI8I4O3U"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Normal player inspected, verified NFL Films channel, source duration 6:44 after skipping advertisement with exposed player control. Page identifies Saints playoff game; screenshots at 3:22 show press conference and 5:23 show locker room. Edited narrative film, not a continuous play. No acquisition or route qualification."
+    },
+    {
+      "id": "purpleinsider-jefferson-seattle",
+      "title": "Film study: ten Jefferson catches vs Seattle, December 2024",
+      "url": "https://www.purpleinsider.football/p/film-study-breaking-down-all-10-justin",
+      "kind": "reference",
+      "publisher": "Purple Insider",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.purpleinsider.football/p/film-study-breaking-down-all-10-justin"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "reference_only",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Published 2024-12-25, paid article. Refers to Seattle in 2024, not Buffalo in 2022. Public preview identifies Q1 8:06 / third-and-3 / SEA10 and Q1 4:57 / first-and-10 / MIN23. Game clocks are not local video timestamps. Do not scrape subscriber-only footage or count ten annotated clips."
+    },
+    {
+      "id": "trevorfiez-tracking",
+      "title": "Football Player Tracking Dataset",
+      "url": "https://github.com/trevorfiez/Football-Player-Tracking-Dataset",
+      "kind": "dataset",
+      "publisher": "trevorfiez",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/trevorfiez/Football-Player-Tracking-Dataset"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "reference_only",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Annotations for detection/tracking; raw images absent. Top-level listing has no LICENSE. README refers to unsupported nflvid acquisition last described as working in May 2017; no downloader executed. Obtain annotation permission and a separately authorized matching video delivery; reconcile game IDs before use. This is not receiver-route ground truth."
+    },
+    {
+      "id": "nfl-route-tree-jefferson",
+      "title": "Justin Jefferson NFL route-tree 2022 request (unresolved)",
+      "url": null,
+      "kind": "unresolved_request",
+      "publisher": "NFL",
+      "verification": "unverified",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "reference_only",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "No exact official 2022 video identified within bounded web search. Do not substitute 2016 route charts or 2023 Diggs target charts. Needs exact official URL, then permissions and frame review."
+    },
+    {
+      "id": "nfl-route-tree-diggs",
+      "title": "Stefon Diggs NFL route-tree 2022 request (unresolved)",
+      "url": null,
+      "kind": "unresolved_request",
+      "publisher": "NFL",
+      "verification": "unverified",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "reference_only",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "No exact official 2022 video identified within bounded web search. Do not substitute 2016 route charts or 2023 Diggs target charts. Needs exact official URL, then permissions and frame review."
+    },
+    {
+      "id": "falcons-senior-bowl",
+      "title": "Inside Wide Receiver Drills at the Senior Bowl (2016-01-27 listing)",
+      "url": "https://www.atlantafalcons.com/video/inside-wide-receiver-drills-at-the-senior-bowl-16756526",
+      "kind": "video",
+      "publisher": "Atlanta Falcons",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.atlantafalcons.com/sitemap/html/videos/2016/1",
+        "https://www.atlantafalcons.com/video/inside-wide-receiver-drills-at-the-senior-bowl-16756526"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "blocked_permission",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder.",
+          "Obtain an authorized downloadable file, then inspect frames and annotate local frame indexes."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Metadata research only; no stream extraction or access-control bypass."
+      },
+      "notes": "Official page fetched: South team Day 2 WR/DB one-on-one drills; official index dates publication to 2016-01-27. No rep timestamps or frame review; drill domain differs from game coverage."
+    },
+    {
+      "id": "obj-official-live",
+      "title": "Odell Beckham Jr. Makes Catch of the Year!",
+      "url": "https://www.youtube.com/watch?v=zxbz3DDQzHU",
+      "kind": "video",
+      "publisher": "NFL",
+      "verification": "local_sidecar",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=zxbz3DDQzHU"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "local_present",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "No download attempted. Existing files are inventoried without treating possession as permission."
+      },
+      "notes": "Existing source sidecar reports NFL uploader and 76 s rounded source duration. OBJ event vs Dallas 2014-11-23 per existing docs. Prior user-requested download is not evidence of footage reuse permission."
+    },
+    {
+      "id": "obj-official-angles",
+      "title": "Every angle: OBJ one-handed touchdown",
+      "url": "https://www.youtube.com/watch?v=818_M8gOnqQ",
+      "kind": "video",
+      "publisher": "NFL",
+      "verification": "local_sidecar",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=818_M8gOnqQ"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "local_present",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "No download attempted. Existing files are inventoried without treating possession as permission."
+      },
+      "notes": "Existing source sidecar; replay excerpt source frames [1906,2081), 175 local frames. Slow-motion timing is unresolved; nominal fps is not physical event timing."
+    },
+    {
+      "id": "baker-commons",
+      "title": "Kickoff Baker v Benedictine 2014",
+      "url": "https://commons.wikimedia.org/wiki/File:Kickoff_Baker_v_Benedictine_2014.webm",
+      "kind": "video",
+      "publisher": "Paulmcdonald",
+      "verification": "official_page",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kickoff_Baker_v_Benedictine_2014.webm"
+      ],
+      "rights": {
+        "status": "verified_license",
+        "license": "CC-BY-SA-4.0",
+        "evidence_url": "https://commons.wikimedia.org/wiki/File:Kickoff_Baker_v_Benedictine_2014.webm",
+        "reviewed_by": "Codex source-page review 2026-11-30",
+        "benchmark_use_allowed": true,
+        "redistribution_allowed": true,
+        "conditions": "Attribute Paulmcdonald, link CC BY-SA 4.0, indicate changes, and apply ShareAlike to distributed adaptations."
+      },
+      "acquisition": {
+        "status": "local_present",
+        "prerequisites": [
+          "Retain attribution, license link, and modification notice; satisfy license conditions."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "Rights-cleared file already local; no redundant download. Direct Commons original file is the authorized delivery alternative, subject to attribution and ShareAlike."
+      },
+      "notes": "Own-work license verified live from description page. Kickoff is out of scope for a receiver pass-route benchmark; may support separate tracking robustness work."
+    },
+    {
+      "id": "ridley-commons",
+      "title": "Minicamp day 1 highlights of WR Calvin Ridley",
+      "url": "https://commons.wikimedia.org/wiki/File:Minicamp_day_1_highlights_of_WR_Calvin_Ridley.webm",
+      "kind": "video",
+      "publisher": "Atlanta Falcons",
+      "verification": "local_sidecar",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://commons.wikimedia.org/wiki/File:Minicamp_day_1_highlights_of_WR_Calvin_Ridley.webm"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "local_present",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "No download attempted. Existing files are inventoried without treating possession as permission."
+      },
+      "notes": "Saved commons-metadata.json reports CC BY 3.0, Atlanta Falcons attribution and official YouTube K-HkiiwaKvE; current page fetch failed. Keep rights pending current verification. Existing six-second derivative source-frame mapping is undocumented."
+    },
+    {
+      "id": "singletary-commons",
+      "title": "Devin Singletary touchdown (51394753691)",
+      "url": "https://commons.wikimedia.org/wiki/File:Devin_Singletary_touchdown_(51394753691).webm",
+      "kind": "video",
+      "publisher": "Ryan Dickey",
+      "verification": "local_sidecar",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://commons.wikimedia.org/wiki/File:Devin_Singletary_touchdown_(51394753691).webm"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "local_present",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "No download attempted. Existing files are inventoried without treating possession as permission."
+      },
+      "notes": "Saved Commons metadata reports CC BY 2.0 but includes license-review-needed category. Do not autoacquire or treat as verified. Description says a rushing touchdown; no receiver-route claim."
+    },
+    {
+      "id": "falcons-minicamp-commons",
+      "title": "2018 Falcons minicamp highlights",
+      "url": "https://commons.wikimedia.org/wiki/File:2018_Falcons_minicamp_highlights.webm",
+      "kind": "video",
+      "publisher": "Atlanta Falcons",
+      "verification": "local_sidecar",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://commons.wikimedia.org/wiki/File:2018_Falcons_minicamp_highlights.webm"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "local_present",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "No download attempted. Existing files are inventoried without treating possession as permission."
+      },
+      "notes": "Saved Commons sidecar reports CC BY 3.0. Current verification pending; not visually reviewed here."
+    },
+    {
+      "id": "bethel-commons",
+      "title": "Justin Bethel interception from minicamp day 3",
+      "url": "https://commons.wikimedia.org/wiki/File:Justin_Bethel_interception_from_minicamp_day_3.webm",
+      "kind": "video",
+      "publisher": "Atlanta Falcons",
+      "verification": "local_sidecar",
+      "checked_at": "2026-11-30",
+      "evidence_urls": [
+        "https://commons.wikimedia.org/wiki/File:Justin_Bethel_interception_from_minicamp_day_3.webm"
+      ],
+      "rights": {
+        "status": "permission_required",
+        "license": null,
+        "evidence_url": null,
+        "reviewed_by": null,
+        "benchmark_use_allowed": false,
+        "redistribution_allowed": false,
+        "conditions": "No footage license established. Public playback is not a grant for acquisition, ML use, or redistribution."
+      },
+      "acquisition": {
+        "status": "local_present",
+        "prerequisites": [
+          "Record permitted benchmark use and compliant delivery method from the rights holder."
+        ],
+        "autoacquire_allowed": false,
+        "notes": "No download attempted. Existing files are inventoried without treating possession as permission."
+      },
+      "notes": "Saved Commons sidecar reports CC BY 3.0. Current verification pending; not visually reviewed here."
+    }
+  ],
+  "assets": [
+    {
+      "path": "data/videos/Kickoff_Baker_v_Benedictine_2014.webm",
+      "sha256": "a7fc80cfdcaf657efe682b791ae8ed5fd57af7de83375f04bd94586d8f4bc991",
+      "bytes": 38596357,
+      "container_frame_count": 943,
+      "fps": 29.97002997002997,
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds_estimate": 31.464766666666666,
+      "timing_basis": "container_fps_not_verified_wall_clock",
+      "id": "local-96b020dc7e6a",
+      "source_id": "baker-commons"
+    },
+    {
+      "path": "data/videos/NFL_OBJ_Cowboys_2014.mp4",
+      "sha256": "b3bfa22683814f37e7cb653a936f6e8b56589f6bbf2edd77e70b8b7febfd0449",
+      "bytes": 4794856,
+      "container_frame_count": 330,
+      "fps": 29.97,
+      "width": 640,
+      "height": 360,
+      "duration_seconds_estimate": 11.01101101101101,
+      "timing_basis": "container_fps_not_verified_wall_clock",
+      "id": "local-dcef67071e57",
+      "source_id": "obj-official-live"
+    },
+    {
+      "path": "data/videos/OBJ_Every_Angle.mp4",
+      "sha256": "384c2b13cf8cfaef356af90e966c7833de7281c6cb1a70a9cb703b0bbc752e4d",
+      "bytes": 9231485,
+      "container_frame_count": 2837,
+      "fps": 23.976023976023978,
+      "width": 640,
+      "height": 360,
+      "duration_seconds_estimate": 118.32654166666666,
+      "timing_basis": "container_fps_not_verified_wall_clock",
+      "id": "local-35063bec6884",
+      "source_id": "obj-official-angles"
+    },
+    {
+      "path": "data/videos/OBJ_Route_Following_Replay.mp4",
+      "sha256": "f60b35e48308899659a6cfa237b60b3bd1c8d6aafebc205757b71096108a7ce5",
+      "bytes": 2560138,
+      "container_frame_count": 175,
+      "fps": 23.976,
+      "width": 640,
+      "height": 360,
+      "duration_seconds_estimate": 7.298965632298966,
+      "timing_basis": "container_fps_not_verified_wall_clock",
+      "id": "local-687451f76334",
+      "source_id": "obj-official-angles"
+    },
+    {
+      "path": "data/videos/candidates/2018_Falcons_minicamp_highlights.webm",
+      "sha256": "b5ada9b70d2dc478a642f2fb33eaaf17f846c5e390cdd68c05bc494292c20863",
+      "bytes": 8975831,
+      "container_frame_count": 939,
+      "fps": 23.976023976023978,
+      "width": 1280,
+      "height": 720,
+      "duration_seconds_estimate": 39.164125,
+      "timing_basis": "container_fps_not_verified_wall_clock",
+      "id": "local-6ab4b44126da",
+      "source_id": "falcons-minicamp-commons"
+    },
+    {
+      "path": "data/videos/candidates/Atlanta_Falcons_Calvin_Ridley_Route_2018.mp4",
+      "sha256": "57075bd02b6ea2d9181202a4c4e46187184ca8cceb57f2909b49d57c8f88609c",
+      "bytes": 10422053,
+      "container_frame_count": 180,
+      "fps": 29.97,
+      "width": 1280,
+      "height": 720,
+      "duration_seconds_estimate": 6.0060060060060065,
+      "timing_basis": "container_fps_not_verified_wall_clock",
+      "id": "local-433dc25c595e",
+      "source_id": "ridley-commons"
+    },
+    {
+      "path": "data/videos/candidates/Devin_Singletary_touchdown.webm",
+      "sha256": "55588e10ee4080f58e2bd0b151b19ec7525abbef477957df22de51a9a63073e5",
+      "bytes": 23756344,
+      "container_frame_count": 453,
+      "fps": 30.0,
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds_estimate": 15.1,
+      "timing_basis": "container_fps_not_verified_wall_clock",
+      "id": "local-f2070a6e30a6",
+      "source_id": "singletary-commons"
+    },
+    {
+      "path": "data/videos/candidates/Justin_Bethel_interception_from_minicamp_day_3.webm",
+      "sha256": "8b04d1abe7e8d9ceedf55b766cb3e6589b7bf07dcbe254e7e81d7d124cfc00d6",
+      "bytes": 5290290,
+      "container_frame_count": 331,
+      "fps": 23.976023976023978,
+      "width": 1280,
+      "height": 720,
+      "duration_seconds_estimate": 13.805458333333332,
+      "timing_basis": "container_fps_not_verified_wall_clock",
+      "id": "local-f2e40475cc31",
+      "source_id": "bethel-commons"
+    },
+    {
+      "path": "data/videos/candidates/Minicamp_day_1_highlights_of_WR_Calvin_Ridley.webm",
+      "sha256": "7c9286a2b81264ec35f24a953dba9241a33b6212fc35c7ff4268b5596c1725ee",
+      "bytes": 9148990,
+      "container_frame_count": 577,
+      "fps": 29.97002997002997,
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds_estimate": 19.252566666666667,
+      "timing_basis": "container_fps_not_verified_wall_clock",
+      "id": "local-fc92bfca39c0",
+      "source_id": "ridley-commons"
+    },
+    {
+      "path": "data/videos/candidates/NFL_Bills_Bears_Singletary_Touchdown_2021.mp4",
+      "sha256": "9f46c5cd4bfd1a3309344d1862cdf12d8cf95a4b81563b9d2013d2a615cdbbed",
+      "bytes": 37653513,
+      "container_frame_count": 285,
+      "fps": 30.0,
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds_estimate": 9.5,
+      "timing_basis": "container_fps_not_verified_wall_clock",
+      "id": "local-1c56553b3165",
+      "source_id": "singletary-commons"
+    },
+    {
+      "path": "data/videos/candidates/OBJ_Cowboys_2014_source.mp4",
+      "sha256": "b12e967a00137c37d90951adf5822c65654c955d9f5812b665314ad422e9a770",
+      "bytes": 6765528,
+      "container_frame_count": 2266,
+      "fps": 29.97002997002997,
+      "width": 640,
+      "height": 360,
+      "duration_seconds_estimate": 75.60886666666667,
+      "timing_basis": "container_fps_not_verified_wall_clock",
+      "id": "local-67c177c24906",
+      "source_id": "obj-official-live"
+    },
+    {
+      "path": "data/videos/raw/Kickoff_Baker_v_Benedictine_2014.webm",
+      "sha256": "a7fc80cfdcaf657efe682b791ae8ed5fd57af7de83375f04bd94586d8f4bc991",
+      "bytes": 38596357,
+      "container_frame_count": 943,
+      "fps": 29.97002997002997,
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds_estimate": 31.464766666666666,
+      "timing_basis": "container_fps_not_verified_wall_clock",
+      "id": "local-fc9e05cde5ad",
+      "source_id": "baker-commons"
+    }
+  ],
+  "clips": [
+    {
+      "id": "obj-live",
+      "source_id": "obj-official-live",
+      "asset_id": "local-dcef67071e57",
+      "start_frame": 0,
+      "end_frame_exclusive": 330,
+      "play_type": "pass",
+      "status": "needs_annotation",
+      "split_group": "obj-dallas-2014-11-23",
+      "split": "unassigned",
+      "events": {},
+      "annotation": {
+        "reviewer": null,
+        "reviewed_at": null,
+        "receiver_id": null,
+        "receiver_evidence": null,
+        "route_label": null,
+        "route_evidence": null,
+        "label_origin": null,
+        "trajectory_csv": null
+      },
+      "review": {
+        "reviewed_frames": [
+          0,
+          82,
+          165,
+          247,
+          329
+        ],
+        "continuous_view": null,
+        "receiver_visible_snap_to_arrival": false,
+        "timing_verified": null,
+        "notes": "Codex visual contact-sheet review, 2026-11-30. Wide broadcast beginning; camera moves to catch view later. Receiver path is not visible across all sampled stages. Need full frame-by-frame review and camera-cut boundaries."
+      },
+      "calibration": {
+        "quality": "unreviewed",
+        "holdout_error_yards": null,
+        "valid_frame_interval": null,
+        "evidence": null,
+        "camera_motion_reviewed": false
+      }
+    },
+    {
+      "id": "obj-replay",
+      "source_id": "obj-official-angles",
+      "asset_id": "local-687451f76334",
+      "start_frame": 0,
+      "end_frame_exclusive": 175,
+      "play_type": "pass",
+      "status": "needs_annotation",
+      "split_group": "obj-dallas-2014-11-23",
+      "split": "unassigned",
+      "events": {},
+      "annotation": {
+        "reviewer": null,
+        "reviewed_at": null,
+        "receiver_id": null,
+        "receiver_evidence": null,
+        "route_label": null,
+        "route_evidence": null,
+        "label_origin": null,
+        "trajectory_csv": null
+      },
+      "review": {
+        "reviewed_frames": [
+          0,
+          43,
+          87,
+          131,
+          174
+        ],
+        "continuous_view": null,
+        "receiver_visible_snap_to_arrival": null,
+        "timing_verified": false,
+        "notes": "Codex visual contact-sheet review, 2026-11-30. Receiver and nearby defender appear through sampled replay progression; camera pan/zoom and replay timing require review. No identity, route label, event indexes, physical speed or calibration accuracy assigned."
+      },
+      "calibration": {
+        "quality": "unreviewed",
+        "holdout_error_yards": null,
+        "valid_frame_interval": null,
+        "evidence": null,
+        "camera_motion_reviewed": false
+      }
+    },
+    {
+      "id": "baker-kickoff",
+      "source_id": "baker-commons",
+      "asset_id": "local-96b020dc7e6a",
+      "start_frame": 0,
+      "end_frame_exclusive": 941,
+      "play_type": "kickoff",
+      "status": "rejected_scope",
+      "split_group": "baker-commons",
+      "split": "unassigned",
+      "events": {},
+      "annotation": {
+        "reviewer": null,
+        "reviewed_at": null,
+        "receiver_id": null,
+        "receiver_evidence": null,
+        "route_label": null,
+        "route_evidence": null,
+        "label_origin": null,
+        "trajectory_csv": null
+      },
+      "review": {
+        "reviewed_frames": [
+          0,
+          235,
+          471,
+          707
+        ],
+        "continuous_view": null,
+        "receiver_visible_snap_to_arrival": null,
+        "timing_verified": null,
+        "notes": "Codex visual contact-sheet review, 2026-11-30. Spectator view of kickoff/return. Crowd occlusion, panning and distant players. Not a pass-route example. Final nominal container frame was not readable by seek."
+      },
+      "calibration": {
+        "quality": "unreviewed",
+        "holdout_error_yards": null,
+        "valid_frame_interval": null,
+        "evidence": null,
+        "camera_motion_reviewed": false
+      }
+    },
+    {
+      "id": "ridley-practice",
+      "source_id": "ridley-commons",
+      "asset_id": "local-433dc25c595e",
+      "start_frame": 0,
+      "end_frame_exclusive": 180,
+      "play_type": "practice",
+      "status": "needs_annotation",
+      "split_group": "ridley-commons",
+      "split": "unassigned",
+      "events": {},
+      "annotation": {
+        "reviewer": null,
+        "reviewed_at": null,
+        "receiver_id": null,
+        "receiver_evidence": null,
+        "route_label": null,
+        "route_evidence": null,
+        "label_origin": null,
+        "trajectory_csv": null
+      },
+      "review": {
+        "reviewed_frames": [
+          0,
+          45,
+          90,
+          135,
+          179
+        ],
+        "continuous_view": null,
+        "receiver_visible_snap_to_arrival": null,
+        "timing_verified": null,
+        "notes": "Codex visual contact-sheet review, 2026-11-30. Ground-level practice receiver sequence; jersey 18 visible in later samples. Player name comes from saved source title, not independently verified identity. Few stable field intersections and camera motion; no calibration qualification."
+      },
+      "calibration": {
+        "quality": "unreviewed",
+        "holdout_error_yards": null,
+        "valid_frame_interval": null,
+        "evidence": null,
+        "camera_motion_reviewed": false
+      }
+    }
+  ]
+}
