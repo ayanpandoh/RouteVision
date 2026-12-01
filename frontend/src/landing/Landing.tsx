@@ -34,10 +34,11 @@ function Nav({ launch }: { launch: Launch }) {
           <button className={link} onClick={() => scrollTo('ch-2')}>How it works</button>
           <button className={link} onClick={() => scrollTo('ch-3')}>Tools</button>
           <button className={link} onClick={() => scrollTo('ch-4')}>Evidence</button>
+          <button className={link} onClick={() => scrollTo('whats-ahead')}>The future</button>
         </nav>
         <LaunchButton launch={launch} />
       </div>
-      <nav aria-label="Sections" className="flex justify-between gap-3 border-t border-line px-5 py-3 text-xs md:hidden"><button onClick={() => scrollTo('ch-1')}>See it work</button><button onClick={() => scrollTo('ch-2')}>How it works</button><button onClick={() => scrollTo('ch-4')}>Evidence</button></nav>
+      <nav aria-label="Sections" className="flex justify-between gap-2 border-t border-line px-5 py-3 text-xs md:hidden"><button onClick={() => scrollTo('ch-1')}>See it work</button><button onClick={() => scrollTo('ch-2')}>How it works</button><button onClick={() => scrollTo('ch-4')}>Evidence</button><button onClick={() => scrollTo('whats-ahead')}>The future</button></nav>
     </header>
   )
 }

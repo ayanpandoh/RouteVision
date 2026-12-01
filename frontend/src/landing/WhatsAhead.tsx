@@ -225,7 +225,7 @@ export function WhatsAhead({ scroller }: { scroller: RefObject<HTMLDivElement | 
   const bar = useTransform(p, [0, 1], [0, 1])
 
   return (
-    <section id="whats-ahead" aria-label="What's ahead">
+    <section id="whats-ahead" className="scroll-mt-[98px] md:scroll-mt-14" aria-label="What's ahead">
       <div className={`${sectionClass} grid items-end gap-x-16 gap-y-8 border-t border-line lg:grid-cols-[minmax(0,8fr)_minmax(0,5fr)]`}>
         <div>
           <p className="text-sm font-medium tracking-wide text-accent">THE FUTURE OF ROUTEVISION</p>
