@@ -7,6 +7,7 @@ import { RouteDemo } from './RouteDemo'
 import { ReplayPlayer } from './ReplayPlayer'
 import { Features, sectionClass } from './Features'
 import { Research, Technology } from './Research'
+import { WhatsAhead } from './WhatsAhead'
 import { ChapterHeader, EvidenceStrip, Reveal, ScrollerCtx, SectionRail } from './Structure'
 
 type Launch = (origin?: { x: number; y: number }) => void
@@ -81,6 +82,7 @@ export default function Landing({ launch }: { launch: Launch }) {
         <ChapterHeader index={4} />
         <Reveal><Technology /></Reveal>
         <Reveal><section className="border-t border-line"><div className={`${sectionClass} flex flex-wrap items-end justify-between gap-8`}><div><h2 className="display text-[clamp(2.5rem,5vw,5rem)]">From film to insight.</h2><p className="mt-6 max-w-[55ch] leading-relaxed text-mute">Upload football footage, track players and explore the spatial dynamics behind every play.</p></div><LaunchButton launch={launch} size="lg" /></div></section></Reveal>
+        <WhatsAhead scroller={scroller} />
       </main>
       <footer className="border-t border-line"><div className="mx-auto flex max-w-[1440px] flex-wrap justify-between gap-5 px-[clamp(20px,4vw,56px)] py-8 text-xs leading-relaxed text-dim"><img src="/brand/logo-on-light.png" alt="RouteVision" className="h-5 w-auto"/><p className="max-w-[80ch]">Featured footage: <a className="underline" href="https://www.youtube.com/watch?v=zxbz3DDQzHU">NFL’s official OBJ touchdown upload</a>, Giants–Cowboys, November 23, 2014. First 330 frames, trimmed and transcoded; actual model overlays in the demonstration. NFL/NBC broadcast footage, not Creative Commons. All footage and player paths use this excerpt. Experimental field estimates cover only the opening 3.2 seconds; no route is invented off-screen.</p></div></footer>
     </div>
