@@ -21,9 +21,6 @@ frontend/dist/
 kaggle.json
 
 # Extracted source footage and private review frames
-frontend/public/demo/*.mp4
-frontend/public/demo/*.webm
-frontend/public/demo/still.jpg
 data/manifests/review_frames/
 
 .vercel
